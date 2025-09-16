@@ -7,6 +7,8 @@ app.use(cookieParser());
 app.use(express.json({ limit: "15mb" }));
 app.use(express.urlencoded({ extended: true, limit: "15mb" }));
 
+import { userRoutes } from "../routs/user.routes.js";
 
+app.use("/api/v1/user",userRoutes);
 
 export { app };

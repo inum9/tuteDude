@@ -10,7 +10,7 @@ const userSchema = new Schema(
     name: { type: String, required: true, trim: true },
     email: { type: String, required: true, unique: true, lowercase: true, trim: true },
     password: { type: String, required: [true, 'Password is required'] },
-    role: { type: String, enum: ['patient', 'admin'], default: 'patient' },
+    role: { type: String, enum: ['interviewer', 'admin'], default: 'interviewer' },
     refreshToken: { type: String },
   },
   { timestamps: true }
