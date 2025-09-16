@@ -1,0 +1,12 @@
+// src/app.js - Enhanced static file serving with debugging
+import express from "express";
+
+import cookieParser from "cookie-parser";
+const app= express();
+app.use(cookieParser());
+app.use(express.json({ limit: "15mb" }));
+app.use(express.urlencoded({ extended: true, limit: "15mb" }));
+
+
+
+export { app };
